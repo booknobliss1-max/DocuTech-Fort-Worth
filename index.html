@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fort Worth Documenter Portfolio – Meetings Covered</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 2rem;
+      background: #f5f5f7;
+      color: #222;
+    }
+    header { margin-bottom: 1.5rem; }
+    h1 { margin: 0 0 0.25rem; }
+    .subtitle { color: #555; font-size: 0.95rem; }
+
+    .controls {
+      display: flex; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap;
+    }
+    .controls input, .controls select {
+      padding: 0.4rem 0.6rem; border-radius: 4px; border: 1px solid #ccc; font-size: 0.9rem;
+    }
+
+    .meetings {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1rem;
+    }
+
+    .meeting-card {
+      background: #fff;
+      border-radius: 6px;
+      border: 1px solid #ddd;
+      padding: 1rem;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+    }
+
+    .meeting-title {
+      font-weight: 600;
+      font-size: 1.1rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .meta {
+      font-size: 0.85rem;
+      color: #555;
+      margin-bottom: 0.5rem;
+    }
+
+    .tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      padding: 0.15rem 0.4rem;
+      border-radius: 999px;
+      background: #eef3ff;
+      color: #334;
+      margin-right: 0.25rem;
+      margin-top: 0.25rem;
+    }
+
+    a.notes-link {
+      display: inline-block;
+      margin-top: 0.5rem;
+      font-size: 0.85rem;
+      color: #0057d8;
+      text-decoration: none;
+    }
+
+    footer {
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Meetings Covered as a Fort Worth Documenter</h1>
+  <div class="subtitle">
+    Documented by Edward & Tiffany · Fort Worth Report · City Bureau Documenters.org
+  </div>
+</header>
+
+<section class="controls">
+  <div>
+    <label for="search">Search meetings:</label><br>
+    <input id="search" type="text" placeholder="e.g. TRE, Safe Routes, Pre-Construction">
+  </div>
+  <div>
+    <label for="category">Filter by type:</label><br>
+    <select id="category">
+      <option value="">All types</option>
+      <option value="preconstruction">Pre‑Construction</option>
+      <option value="transportation">Transportation</option>
+      <option value="schools">School Safety</option>
+      <option value="civic">Civic Committees</option>
+      <option value="social">Social Services</option>
+    </select>
+  </div>
+</section>
+
+<section class="meetings" id="meetings">
+
+  <!-- TRE @ Haltom -->
+  <article class="meeting-card" data-category="preconstruction transportation" data-keywords="tre haltom pre construction rail safety">
+    <div class="meeting-title">TRE @ Haltom – Pre‑Construction Meeting</div>
+    <div class="meta">
+      <strong>Agency:</strong> Trinity Railway Express (TRE)<br>
+      <strong>Type:</strong> Pre‑Construction<br>
+      <strong>Date:</strong> <!-- Add date here -->
+    </div>
+    <span class="tag">Transportation</span>
+    <span class="tag">Pre‑Construction</span>
+    <a class="notes-link" 
+       href="https://fortworth-tx.documenters.org/assignments/tre-haltom-pre-construction-meeting-21146/" 
+       target="_blank">View Meeting Notes</a>
+  </article>
+
+  <!-- AM Pate Safe Routes -->
+  <article class="meeting-card" data-category="preconstruction schools" data-keywords="am pate safe routes school safety pre construction">
+    <div class="meeting-title">AM Pate Safe Routes – Pre‑Construction Meeting</div>
+    <div class="meta">
+      <strong>Agency:</strong> City of Fort Worth Transportation & Public Works<br>
+      <strong>Type:</strong> Safe Routes to School / Pre‑Construction<br>
+      <strong>Date:</strong> <!-- Add date here -->
+    </div>
+    <span class="tag">School Safety</span>
+    <span class="tag">Pre‑Construction</span>
+    <a class="notes-link" 
+       href="https://fortworth-tx.documenters.org/assignments/am-pate-safe-routes-pre-construction-meeting-21152/role/33732/" 
+       target="_blank">View Meeting Notes</a>
+  </article>
+
+  <!-- Mayor’s Committee on Persons with Disabilities -->
+  <article class="meeting-card" data-category="civic" data-keywords="mayor committee persons disabilities accessibility advisory">
+    <div class="meeting-title">Mayor’s Committee on Persons with Disabilities</div>
+    <div class="meta">
+      <strong>Agency:</strong> City of Fort Worth<br>
+      <strong>Type:</strong> Civic Advisory Committee<br>
+      <strong>Date:</strong> <!-- Add date here -->
+    </div>
+    <span class="tag">Accessibility</span>
+    <span class="tag">Civic Committee</span>
+    <a class="notes-link" 
+       href="https://fortworth-tx.documenters.org/assignments/mayors-committee-on-persons-with-disabilites-21150/role/33729/" 
+       target="_blank">View Meeting Notes</a>
+  </article>
+
+  <!-- Community Development Committee -->
+  <article class="meeting-card" data-category="civic" data-keywords="community development committee housing grants">
+    <div class="meeting-title">Community Development Committee</div>
+    <div class="meta">
+      <strong>Agency:</strong> City of Fort Worth<br>
+      <strong>Type:</strong> Community Development / Housing<br>
+      <strong>Date:</strong> <!-- Add date here -->
+    </div>
+    <span class="tag">Community Development</span>
+    <span class="tag">Housing & Grants</span>
+    <a class="notes-link" 
+       href="https://fortworth-tx.documenters.org/assignments/community-development-committee-21142/role/33721/" 
+       target="_blank">View Meeting Notes</a>
+  </article>
+
+  <!-- Community Action Partners (CAP) -->
+  <article class="meeting-card" data-category="social" data-keywords="community action partners cap social services poverty assistance">
+    <div class="meeting-title">Community Action Partners (CAP)</div>
+    <div class="meta">
+      <strong>Agency:</strong> City of Fort Worth / CAP<br>
+      <strong>Type:</strong> Social Services / Community Support<br>
+      <strong>Date:</strong> <!-- Add date here -->
+    </div>
+    <span class="tag">Social Services</span>
+    <span class="tag">Community Support</span>
+    <a class="notes-link" 
+       href="https://fortworth-tx.documenters.org/assignments/community-action-partners-cap-21333/" 
+       target="_blank">View Meeting Notes</a>
+  </article>
+
+</section>
+
+<footer>
+  Portfolio artifact demonstrating meeting documentation, civic reporting structure, and front‑end presentation.
+</footer>
+
+<script>
+  const searchInput = document.getElementById('search');
+  const categorySelect = document.getElementById('category');
+  const cards = Array.from(document.querySelectorAll('.meeting-card'));
+
+  function filterMeetings() {
+    const query = searchInput.value.toLowerCase().trim();
+    const category = categorySelect.value;
+
+    cards.forEach(card => {
+      const keywords = card.getAttribute('data-keywords') || '';
+      const cardCategory = card.getAttribute('data-category') || '';
+      const matchesText = !query || keywords.toLowerCase().includes(query);
+      const matchesCategory = !category || cardCategory.includes(category);
+
+      card.style.display = (matchesText && matchesCategory) ? 'block' : 'none';
+    });
+  }
+
+  searchInput.addEventListener('input', filterMeetings);
+  categorySelect.addEventListener('change', filterMeetings);
+</script>
+
+</body>
+</html>
